@@ -329,16 +329,6 @@ Ideas para seguir creciendo (PRs bienvenidas):
 
 ---
 
-## 📸 Para hacerlo viral en LinkedIn
-
-**Receta:**
-
-1. **GIF de 15s**: mostrar cURL → respuesta con índice + migración
-2. **Frase ganadora**: "No alucina: ejecuta EXPLAIN ANALYZE y genera Flyway"
-3. **Comparativa**: "Before: 38ms → After: 6ms 🚀"
-4. **Código abierto**: enlace al repo
-5. **CTA**: "¿Cuántas queries lentas tienes en producción? 🤔"
-
 **Copy sugerido:**
 
 > 🩺 Construí un AI Agent que diagnostica queries SQL (de verdad)
