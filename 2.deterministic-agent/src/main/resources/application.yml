@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: doctor-agents
+  main:
+    web-application-type: none
+    banner-mode: off
+  datasource:
+    url: jdbc:postgresql://localhost:5432/sandbox
+    username: doctor
+    password: secret
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen2.5:7b
+          temperature: 0.0
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.flyway.FlywayAutoConfiguration
+
+logging:
+  level:
+    com.github.vlavid: INFO
+    org.springframework: WARN
+    org.testcontainers: WARN

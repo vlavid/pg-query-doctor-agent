@@ -1,0 +1,25 @@
+{
+  "timestamp" : "2025-12-19T12:56:08.587163",
+  "case" : "case-001",
+  "model" : "llama3.1:8b",
+  "steps" : [ {
+    "state" : "VALIDATE_SQL",
+    "description" : "Validating SQL syntax and policy",
+    "success" : true,
+    "timestamp" : "2025-12-19T12:56:08.587828"
+  }, {
+    "state" : "EXPLAIN_ANALYZE",
+    "description" : "Executed EXPLAIN ANALYZE",
+    "success" : true,
+    "timestamp" : "2025-12-19T12:56:08.601646"
+  }, {
+    "state" : "ANALYZE",
+    "description" : "LLM Analysis complete",
+    "success" : true,
+    "timestamp" : "2025-12-19T12:56:44.007256",
+    "data" : {
+      "inputTokens" : 233,
+      "outputTokens" : 285
+    }
+  } ]
+}
