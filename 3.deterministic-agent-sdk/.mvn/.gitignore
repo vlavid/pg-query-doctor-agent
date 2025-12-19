@@ -1,0 +1,25 @@
+# Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
+
+# Maven build outputs
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Application specific
+application-local.yml

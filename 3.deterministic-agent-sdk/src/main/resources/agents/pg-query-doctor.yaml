@@ -1,0 +1,15 @@
+id: pg-query-doctor
+version: 0.1
+inputs:
+  caseDir:
+    type: string
+    required: true
+  model:
+    type: string
+    required: false
+  reportFile:
+    type: string
+    required: false
+  auditFile:
+    type: string
+    required: false

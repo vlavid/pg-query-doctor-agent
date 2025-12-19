@@ -1,0 +1,45 @@
+{
+  "agent" : "pg-query-doctor",
+  "model" : "gpt-5",
+  "case" : "/Users/vlavid/Documents/GitHub/pg-query-doctor-agent/3.deterministic-agent-sdk/cases/case-001",
+  "startedAt" : "2025-12-19T21:02:27.309062",
+  "steps" : [ {
+    "state" : "SANDBOX",
+    "description" : "Starting Postgres sandbox",
+    "success" : true,
+    "timestamp" : "2025-12-19T21:02:27.336119",
+    "data" : {
+      "image" : "postgres:16-alpine"
+    }
+  }, {
+    "state" : "SEED",
+    "description" : "Applying schema.sql",
+    "success" : true,
+    "timestamp" : "2025-12-19T21:02:28.651642",
+    "data" : {
+      "path" : "/Users/vlavid/Documents/GitHub/pg-query-doctor-agent/3.deterministic-agent-sdk/cases/case-001/schema.sql"
+    }
+  }, {
+    "state" : "SEED",
+    "description" : "Applying seed.sql",
+    "success" : true,
+    "timestamp" : "2025-12-19T21:02:28.730267",
+    "data" : {
+      "path" : "/Users/vlavid/Documents/GitHub/pg-query-doctor-agent/3.deterministic-agent-sdk/cases/case-001/seed.sql"
+    }
+  }, {
+    "state" : "EXPLAIN",
+    "description" : "Running EXPLAIN ANALYZE",
+    "success" : true,
+    "timestamp" : "2025-12-19T21:02:28.821207"
+  }, {
+    "state" : "ANALYZE",
+    "description" : "Copilot analysis complete",
+    "success" : true,
+    "timestamp" : "2025-12-19T21:02:41.969334",
+    "data" : {
+      "model" : "gpt-5"
+    }
+  } ],
+  "finishedAt" : "2025-12-19T21:02:41.970019"
+}
