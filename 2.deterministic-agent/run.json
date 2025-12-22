@@ -1,25 +1,25 @@
 {
-  "timestamp" : "2025-12-19T12:56:08.587163",
+  "timestamp" : "2025-12-22T16:33:02.537511",
   "case" : "case-001",
-  "model" : "llama3.1:8b",
+  "model" : "qwen2.5:7b",
   "steps" : [ {
     "state" : "VALIDATE_SQL",
     "description" : "Validating SQL syntax and policy",
     "success" : true,
-    "timestamp" : "2025-12-19T12:56:08.587828"
+    "timestamp" : "2025-12-22T16:33:02.538441"
   }, {
     "state" : "EXPLAIN_ANALYZE",
     "description" : "Executed EXPLAIN ANALYZE",
     "success" : true,
-    "timestamp" : "2025-12-19T12:56:08.601646"
+    "timestamp" : "2025-12-22T16:33:02.552569"
   }, {
     "state" : "ANALYZE",
     "description" : "LLM Analysis complete",
     "success" : true,
-    "timestamp" : "2025-12-19T12:56:44.007256",
+    "timestamp" : "2025-12-22T16:33:16.374106",
     "data" : {
-      "inputTokens" : 233,
-      "outputTokens" : 285
+      "inputTokens" : 272,
+      "outputTokens" : 483
     }
   } ]
 }
